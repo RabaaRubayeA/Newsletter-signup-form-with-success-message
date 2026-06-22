@@ -1,0 +1,310 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --red: hsl(4, 100%, 67%);
+     /* rgb(255, 98, 87); */
+    --light-red:hsla(4, 100%, 67%, 0.5);
+    --blue-800: hsl(234, 29%, 20%);
+    --blue-700: hsl(235, 18%, 26%);
+    --grey: hsl(0, 0%,58%);
+    --grey-800: rgb(29, 29, 32);
+    --white: white;
+}
+
+@font-face {
+    font-family: Roboto;
+    src: url('assets/fonts/Roboto-Regular.ttf');
+
+}
+
+@font-face{
+    font-family: Roboto-bold;
+    src: url('assets/fonts/Roboto-Bold.ttf')
+}
+body{  
+    height: 100vh;
+    padding:0 1rem;
+    background: var(--grey-800);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family:Roboto, 'Times New Roman',sans-serif;  
+}
+
+.sign-up-page-container{
+    width: 100%;
+    padding: 1.3rem;
+    background: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+}
+.image-container{
+    width: 100%;
+    aspect-ratio: 375/284;
+    background-image: url('assets/images/illustration-sign-up-mobile.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.text-container{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    padding-top: 1.5rem;
+}
+
+.title{
+    margin-bottom: 1.5rem;
+}
+
+.text{
+    font-size: 1rem;
+}
+
+.list{
+    margin-top: 1rem;
+    list-style: none;
+    padding: 0;
+    line-height: 2;
+}
+
+.item{
+
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.image{ 
+    margin-top: .3rem;
+}
+
+.form-container{
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.label-error-container{
+    display: flex;
+    flex-direction: row;
+}
+
+label{
+    font-weight: 700;
+    margin-right: auto;
+    margin-bottom: 1rem;
+}
+
+#user-email{
+    line-height: 2.5rem;
+    width: 100%;
+    padding-left: 1rem;
+    margin-bottom: 1rem;
+    border: 1px solid var(--blue-800);
+    cursor: pointer;
+    
+}
+
+#user-email:focus{
+    outline:2px solid var(--blue-800);}
+
+.submit-button{
+    width: 100%;
+    background: var(--blue-700);
+    padding: 1rem;
+    border: none;
+    border-radius: 8px;
+    color: var(--white);
+    transition:background .3s ease;
+   
+    
+}
+
+.submit-button:hover{
+    background: linear-gradient(to left,#E46D51,#E84F79);
+    box-shadow: 0px 2px 15px #e84f79;
+}
+
+
+/* Special classes used for user interaction */
+/* .button-active-state{
+    background: linear-gradient(to left,#E46D51,#E84F79);
+    box-shadow: 0px 2px 15px #e84f79;
+} */
+
+.error-message{
+    color: var(--red);
+}
+
+.red-background{
+    background-color: var(--light-red);
+    
+}
+
+.hidden{
+    display: none;
+}
+
+/* Thank you page styles */
+
+
+.thank-you-page-container{
+    width: 100%;
+    height: 100vh;
+    background: var(--white);
+    display: flex;
+    flex-direction: column;
+    padding: 8rem 2rem;
+}
+
+.big-check{
+    width: 50px;
+    aspect-ratio: 1;
+    margin-bottom: 2rem;
+}
+
+.thanks-title{
+    margin-bottom: 1rem;
+    color: var(--blue-800);
+    
+}
+
+.thank-you-message{
+    font-size: .875rem;
+    font-family: Roboto, sans-serif; 
+    line-height:1.5;
+    margin-bottom: 10rem;
+    text-align: left;
+    
+}
+
+.dismiss-button{
+    width: 100%;
+    font-family: Roboto, sans-serif; 
+    font-size: 1rem;
+    padding: 1rem 3rem;
+    background: var(--blue-800);
+    color: var(--white);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition:background .3s ease;
+     
+}
+
+.dismiss-button:hover{
+    background: linear-gradient(to left,#E46D51,#E84F79);
+    box-shadow: 0px 2px 15px #e84f79;
+}
+
+footer{
+    /* width: 50%; */
+    font-size: 1rem;
+    background: var(--white);
+    padding: .5rem;
+
+}
+
+.attribution { 
+    font-size: 0.6875rem; text-align: center; 
+}
+    .attribution a { 
+        color: hsl(228, 45%, 44%); 
+    }
+.hidden{
+    display: none;
+}
+
+
+@media (min-width: 800px){
+
+    body{
+        max-width: 800px;
+        margin: auto;
+        display: flex;
+        place-self: center;
+    }
+
+    .sign-up-page-container{
+        height: auto;
+        min-width: 800px;
+        display: flex;
+        flex-direction: row-reverse;
+        border-radius: 20px;
+       
+    }
+
+    .title{
+        margin-top: 2rem;
+        /* font-size: 1.7rem; */
+    }
+
+    .text{
+        font-size:1rem;
+    }
+    .image-container{
+        
+    width: 45%;
+    aspect-ratio: 400/593;
+    background-image: url('assets/images/illustration-sign-up-desktop.svg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: none;
+    border-radius: 0;
+    }
+
+    .text-container{
+        width: 55%;
+    }
+
+  
+
+/* Thank you page styles */
+
+.thank-you-page-container{
+    width: 450px;
+    height: 400px;
+    place-self: center;
+    padding-top: 1rem;
+    border-radius: 20px;
+}
+
+.thank-you-message{
+    margin-bottom: 3rem;
+}
+
+/* .dismiss-button:hover{
+    background: linear-gradient(to left,#E46D51,#E84F79);
+    box-shadow: 0px 2px 15px #e84f79;
+} */
+
+
+footer{
+     width: 450px;
+     margin-top: 80px;
+     position: absolute;
+     bottom: 0;
+}
+
+.hidden{
+    display: none;
+}
+/* .red-background{
+    background: var(--light-red);
+    
+}  */
+
+.red-background{
+    background-color: #fa9898;
+    
+}
+
+}

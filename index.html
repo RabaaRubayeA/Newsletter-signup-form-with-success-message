@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Newsletter sign-up form with success message</title>
+
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Sign-up form start -->
+  <div id="sign-up-page-container" class="sign-up-page-container">
+    <div class="image-container">
+    </div>
+    <div class="text-container">
+      <h1 class="title">Stay updated!</h1>
+      <p class="text">  Join 60,000+ product managers receiving monthly updates on:</p>
+      <ul class="list">
+        <li class="item">
+          <img class="image" src="assets/images/icon-list.svg" alt="a check icon">
+          <span>Product discovery and building what matters</span>
+        </li>
+        <li class="item">
+          <img class="image" src="assets/images/icon-list.svg" alt="a check icon">
+          <span>Measuring to ensure updates are a success</span>
+        </li>
+        
+        <li class="item">
+          <img class="image" src="assets/images/icon-list.svg" alt="a check icon">
+          <span>And much more!</span>
+        </li>
+      </ul>
+      <form class="form-container" id="sign-up-form"novalidate>
+        <div class="label-error-container">
+          <label for="user-email">Email address</label>
+          <p id="error-message" class="error-message hidden">Valid email required</p>
+        </div>
+        <input type="email" id="user-email" placeholder="email@company.com">
+        <input type="submit" value="Subscribe to monthly newsletter" class="submit-button">
+      </form>
+    </div>
+    
+   </div>
+  <!-- Sign-up form end -->
+
+  <!-- Success message start -->
+  
+  <div id="thank-you-page-container" class="thank-you-page-container hidden">
+  <img class="big-check" src="assets/images/icon-list.svg" alt="a check icon">
+  <h1 class="thanks-title">Thanks for<br> subscribing!</h1>
+  <p class="thank-you-message" id="thank-you-message">your subscription.</p>
+  <button class="dismiss-button" id="dismiss-button">Dismiss message</button>
+
+
+
+</div>
+
+  
+
+
+  <!-- Success message end -->
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://wa.me/967780061237">Rabaa Rubaye</a>.
+  </footer>
+</body>
+</html>
